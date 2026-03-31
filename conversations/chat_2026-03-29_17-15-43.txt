@@ -1,0 +1,24 @@
+R Square Mart - Customer Service Chat
+Date: 2026-03-29 17:15:43
+========================================
+
+Customer: i have a query
+
+R Square Mart: I'm here to help! What's your query?
+
+Customer: i have an issue regarding pant return
+
+R Square Mart: I'd be happy to help with your pant return! Could you please tell me when you purchased the pants and whether you have the original receipt or order number?
+
+Customer: i brought a pant but the pant tore on very first wear
+
+R Square Mart: I'm sorry to hear the pants tore on first wear - that's definitely not acceptable quality. Since this is a defect, we can process a return or exchange for you even if it's been worn. Do you have your receipt or order number, and when did you purchase them?
+
+Customer: yesterday,i do have a reciept
+
+R Square Mart: Perfect! Since you purchased yesterday and have the receipt, you're well within our 30-day return window. You can bring the pants and receipt to any R Square Mart branch for a full refund or exchange. Is there anything else I can help you with?
+
+Customer: not thanks
+
+R Square Mart: You're welcome! Feel free to reach out anytime if you need assistance. Have a great day!
+

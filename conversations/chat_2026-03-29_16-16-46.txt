@@ -1,0 +1,20 @@
+R Square Mart - Customer Service Chat
+Date: 2026-03-29 16:16:46
+========================================
+
+Customer: hi i need help
+
+R Square Mart: Hello! I'm here to help you with any questions about R Square Mart. What can I assist you with today?
+
+Customer: need help regarding a return
+
+R Square Mart: I'd be happy to help with your return! Could you please tell me what item you'd like to return and when you purchased it?
+
+Customer: i need to exchange ashirt
+
+R Square Mart: No problem! I can help with that exchange. When did you purchase the shirt, and do you have your receipt or order number?
+
+Customer: 2 month ago
+
+R Square Mart: I'm sorry, but our exchange policy allows exchanges only within 30 days of purchase. Since you purchased the shirt 2 months ago, it's unfortunately past our exchange window. Is there anything else I can help you with?
+
